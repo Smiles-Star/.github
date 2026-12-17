@@ -3,7 +3,7 @@
 # SMILES STAR
 
 **Make work flow.**  
-*Independent Software, AI Automation, Data Engineering & Security Studio — Aurora, CO*
+*Independent Software, AI Automation, Data Engineering & Security Studio*
 
 [![Website](https://img.shields.io/badge/Website-smilesstar.com-FF5A1F?style=flat-square)](https://smilesstar.com/?utm_source=github&utm_medium=readme)
 [![Security Policy](https://img.shields.io/badge/Security-Trust_Center-111111?style=flat-square)](https://smilesstar.com/security)
