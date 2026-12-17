@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Commercial Audit or Custom Implementation (Smiles Star)
+    url: https://smilesstar.com/?utm_source=github&utm_medium=issue_template
+    about: Need a pre-review security audit, production n8n/data pipeline, or custom engineering?
+  - name: Report a Security Vulnerability Privately
+    url: https://smilesstar.com/security
+    about: Please do not post security issues publicly. View our disclosure policy.
